@@ -455,7 +455,7 @@ if x5sec:
 | `ELM_X5SEC` | `1` | 总开关（`0` 关闭整个自动解） |
 | `ELM_X5SEC_PURE` | `1` | 本地纯算开关（`0` 只走外部） |
 | `ELM_X5SEC_URL` | 外部服务地址 | bx-et 服务 endpoint |
-| `ELM_X5SEC_KEY` | `mikuu2025` | bx-et 服务密钥 |
+| `ELM_X5SEC_KEY` | `##` | bx-et 服务密钥 |
 | `ELM_X5SEC_FIREYE` | `1.234.20` | slide query fireyeVersion |
 | `ELM_X5SEC_PAGEVER` | `0.1.130` | slide query pageVersion |
 | `ELM_X5SEC_UMID` | 内置 | umidToken |
