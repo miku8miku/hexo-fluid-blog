@@ -9,8 +9,10 @@
   window.__dsh_whale_pet_loaded = true;
 
   // 基础 CDN 前缀
-  const CDN_BASE = 'https://cdn.bili33.top/gh/PC2005-cloud/dsh-pet@main/dsh-pet/assets/preview/';
-  const MEME_CDN_BASE = 'https://cdn.bili33.top/gh/PC2005-cloud/dsh-pet@main/dsh-pet/assets/memes/';
+  // 优先使用 jsDelivr。原 cdn.bili33.top 当前会返回 429 Too Many Requests，
+  // 导致脚本虽然正常加载，但待机 GIF 和表情包无法显示。
+  const CDN_BASE = 'https://cdn.jsdelivr.net/gh/PC2005-cloud/dsh-pet@main/dsh-pet/assets/preview/';
+  const MEME_CDN_BASE = 'https://cdn.jsdelivr.net/gh/PC2005-cloud/dsh-pet@main/dsh-pet/assets/memes/';
 
   // 待机动画
   const IDLE_GIF = 'daiji-huxi-xiuxian.gif';
