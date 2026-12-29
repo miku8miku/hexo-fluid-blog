@@ -1,7 +1,7 @@
 ---
 title: OpenClaw 快速开箱指南
 date: 2026-02-02 20:30:00
-index_img: https://cdn.bili33.top/gh/miku8miku/images@main/202601241526664.png
+index_img: /img/posts/c6343b90ef4657b1.webp
 categories: [AI工具]
 tags: [OpenClaw, AI助手, 中文版, Docker, 部署教程]
 ---
@@ -22,7 +22,7 @@ tags: [OpenClaw, AI助手, 中文版, Docker, 部署教程]
 
 **项目地址**：[GitHub - 1186258278/OpenClawChineseTranslation: 🦞 OpenClaw (Clawdbot/Moltbot) 汉化版 - 开源个人 AI 助手中文版 | Claude/ChatGPT LLM 接入 | WhatsApp/Telegram/Discord 多平台 | 每小时自动同步 | CLI + Dashboard 全中文](https://github.com/1186258278/OpenClawChineseTranslation)
 
-![image-20260202201846737](https://cdn.bili33.top/gh/miku8miku/images@main/202602022018858.png)
+![image-20260202201846737](/img/posts/bfaf7799d5220341.webp)
 
 ## 界面预览
 
@@ -30,27 +30,27 @@ tags: [OpenClaw, AI助手, 中文版, Docker, 部署教程]
 
 **概览仪表板** - 网关状态、实例监控、快捷操作一目了然：
 
-![image-20260202201925402](https://cdn.bili33.top/gh/miku8miku/images@main/202602022019439.png)
+![image-20260202201925402](/img/posts/6cc2e155639abf15.webp)
 
 **对话界面** - 与 AI 助手实时交互：
 
-![image-20260202201944089](https://cdn.bili33.top/gh/miku8miku/images@main/202602022019135.png)
+![image-20260202201944089](/img/posts/b813596634bab21e.webp)
 
 **渠道管理** - WhatsApp、Telegram、Discord 等多平台支持：
 
-![image-20260202201959481](https://cdn.bili33.top/gh/miku8miku/images@main/202602022019516.png)
+![image-20260202201959481](/img/posts/0f1fcc0f0972dc81.webp)
 
 **节点配置** - 执行审批、安全策略管理：
 
-![image-20260202202017441](https://cdn.bili33.top/gh/miku8miku/images@main/202602022020478.png)
+![image-20260202202017441](/img/posts/3623647fac71d8a2.webp)
 
 **技能插件** - 1Password、Apple Notes 等丰富扩展：
 
-![image-20260202202031203](https://cdn.bili33.top/gh/miku8miku/images@main/202602022020298.png)
+![image-20260202202031203](/img/posts/25ce065267656aaf.webp)
 
 **安装诊断页** - 全面汉化，有漏掉的可以去提 issue，保障佬友的优质体验：
 
-![image-20260202202040255](https://cdn.bili33.top/gh/miku8miku/images@main/202602022020308.png)
+![image-20260202202040255](/img/posts/13c2bd703e53f3f9.webp)
 
 ## 环境要求
 

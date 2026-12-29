@@ -17,7 +17,7 @@ categories:
 
 首先还是开箱，机子背面是 WiFi 和后台的基本信息。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135974.webp)
+![img](/img/posts/ffb76672d030f084.webp)
 
 先给随身 WiFi 通电，然后连上它的 WiFi，登录后台看一下，确定没有问题就可以拆机了。
 
@@ -25,41 +25,41 @@ categories:
 
 机子背面有两个螺丝，拧掉这两颗螺丝，用工具把外壳撬开，可以看到它自带卡槽。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201123414.webp)
+![img](/img/posts/40588f8424aa59d2.webp)
 
 板号的丝印是: UFI103S_V05，UFI 开头的，基本确定就是高通的芯片。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135477.webp)
+![img](/img/posts/15bdee01e358c82f.webp)
 
 如果你感兴趣，背面的屏蔽罩，可以用小刀撬开，
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201123335.webp)
+![img](/img/posts/d3476d26aa11f5ff.webp)
 
 正面的贴纸也可以撕开，可以看到具体的芯片型号。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201136163.webp)
+![img](/img/posts/080af81e516ba1e5.webp)
 
 # **切卡**
 
 好了，我们首先插入自己的 SIM 卡，它这个需要插入大卡。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135553.webp)
+![img](/img/posts/a2e270237244322f.webp)
 
 注意 SIM 卡的方向，不要插反了。
 
 然后把随身 WiFi 插入电脑，电脑浏览器登录后台，可以在「高级设置 - SIM 卡」中进行切卡操作。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135484.webp)
+![img](/img/posts/f2107e24cd540491.webp)
 
 这里切卡不需要密码，默认是 sim2，我们把它切换到 sim1。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201123111.webp)
+![img](/img/posts/72fc66a165e370a4.webp)
 
 如果你的设备切卡需要密码，可以使用 adb 命令获取到密码，也可以在备份系统时自己查看甚至修改密码，具体操作后面我会讲到。
 
 切卡完成后可以看到，SIM 卡的信息变成了自己的卡（IMSI、ICCID），顶部的网络状态也可用了。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201136714.webp)
+![img](/img/posts/8ea0841e64528cc2.webp)
 
 到这里你就可用正常使用随身 WiFi 了。
 
@@ -67,7 +67,7 @@ categories:
 
 获取各种信息并且进行修改，所以也就不用担心被厂家监控、限速。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135289.webp)
+![img](/img/posts/dcd48cf1df9a293b.webp)
 
 但也正是这个原因，随身 WiFi 的系统也很容易被我们自己搞坏「变砖」。
 
@@ -85,15 +85,15 @@ categories:
 
 要进入 9008 模式，首先需要在电脑上安装驱动，这里用的是 vivo 的 9008 驱动。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135385.webp)
+![img](/img/posts/3a84470c7fdbe555.webp)
 
 驱动安装完成以后。一般情况下，可以在按住 reset 复位键的同时，把随身 WiFi 插入电脑。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135639.webp)
+![img](/img/posts/6b35fda7b0f30a81.webp)
 
 这时候在电脑的「设备管理器 - 端口」下，就会出现一个 9008 的设备。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201123410.webp)
+![img](/img/posts/c745e5521e5b5fdb.webp)
 
 这就表示设备已经进入了 9008 模式。
 
@@ -101,11 +101,11 @@ categories:
 
 其中「edl」的全拼是「Emergency Download Mode」，也就是 9008 模式。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135918.webp)
+![img](/img/posts/2741b766dbdbfe41.webp)
 
 随后设备就会重启，自动进入 9008 模式。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135057.webp)
+![img](/img/posts/3024740fcf95c6d6.webp)
 
 # **Miko 全量备份**
 
@@ -113,53 +113,53 @@ categories:
 
 这时候需要用到一个软件叫做 miko，解压后运行 miko.exe 进行安装。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135819.webp)
+![img](/img/posts/ef7fad9582fbc827.webp)
 
 安装位置根据自己的情况来选择，我这里就是默认一直下一步，安装完成以后，我们需要来到软件的安装目录。
 
 可以直接在桌面快捷方式上右键，选择「属性」
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201123685.webp)
+![img](/img/posts/b39c55561a87f90b.webp)
 
 点击「打开文件所在位置」，
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135492.webp)
+![img](/img/posts/3672b0b60330334b.webp)
 
 然后把 Loader.exe 移动到安装目录，以后只需要运行这个启动器就可以了。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135562.webp)
+![img](/img/posts/7d33f6ae517c882e.webp)
 
 为了方便，可以右键把它发送到桌面，
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135420.webp)
+![img](/img/posts/317e76e4deca279d.webp)
 
 然后重命名为 miko。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135168.webp)
+![img](/img/posts/4ba16a04d375b5dd.webp)
 
 双击 miko 运行它。
 
 我们的目的是备份整个固件，依次选择「Read - Partition Backup/Erase」。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135382.webp)
+![img](/img/posts/d1543c548f37d5b4.webp)
 
 然后点击「Load Partition Structure」，来加载随身 WiFi 的固件内容。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135026.webp)
+![img](/img/posts/80d7b9404dee04bf.webp)
 
 这里需要等待一会，可以在右边的窗口查看现在的状态。
 
 当显示「SUCCESS」、固件的大小以及所用的时间，就表示读取成功了，软件中间也会显示了读取到的所有分区。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135494.webp)
+![img](/img/posts/433085931cb55232.webp)
 
 然后我们全选所有分区，点击「Read Full Image」，选择备份文件的保存位置和文件名，这时候软件下方就会出现一个进度条。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135820.webp)
+![img](/img/posts/9b085cc9ab9ad90e.webp)
 
 当进度条达到 100%，然后稍等一会，等右边的状态窗口显示「SUCCESS」、以及所用时间后就表示备份完成了。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135507.webp)
+![img](/img/posts/526e427e95fa38db.webp)
 
 
 
@@ -167,19 +167,19 @@ categories:
 
 我试了一下，除了显示格式不同之外，并没有发现其它区别。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135181.webp)
+![img](/img/posts/69af604f540a2dcf.webp)
 
 文件大小一样，用压缩软件 7-zip 打开查看，里面包含的内容也都是一样的。
 
 大家选择默认的就可以了。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201124857.webp)
+![img](/img/posts/65ef1cbc419f3ee4.webp)
 
 # **Miko：备份恢复**
 
 再来顺便说一下恢复的操作，依次选择「Flash - emmc block0 flasher」，双击选择备份文件，然后点击「FLASH！」，就可以完整恢复了。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135679.webp)
+![img](/img/posts/e3ba400ef1e6b0cc.webp)
 
 # **QPT：分区备份**
 
@@ -191,29 +191,29 @@ categories:
 
 这个软件不需要安装，但是解压以后需要把文件夹名修改一下，不要包含中文，也不要放在中文的路径下。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135453.webp)
+![img](/img/posts/41a99d2cadfcb4a6.webp)
 
 并且我们需要手动对它进行激活，在 QPT 目录中有一个 KEYGEN 程序。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135201.webp)
+![img](/img/posts/f9da2a2b3cadf61e.webp)
 
 执行后可能需要安装「.NET Framework 3.5」，直接点击下载并安装就可以了。
 
 安装完成以后，继续执行 KEYGEN 程序，点击「GenerateKey」生成一个 key 文件，取个名字后保存在任意位置。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201136822.webp)
+![img](/img/posts/77f77b42a8cf64ec.webp)
 
 然后打开 QPT 软件，
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135927.webp)
+![img](/img/posts/fcf9eba4dec2158f.webp)
 
 点击左上角的「Help - Activate」，
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201124437.webp)
+![img](/img/posts/2321978240ece3b2.webp)
 
 选择刚刚生成的 key 文件，这样就激活成功了，激活后软件右下角会显示：Activated。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201124769.webp)
+![img](/img/posts/aceb228b0637127d.webp)
 
 下面我们进行分区的备份。
 
@@ -221,31 +221,31 @@ categories:
 
 在 QPT 软件中，依次选择「Qualcomm - partition」，然后勾选「Scan」，点击「Do Job」，这时候软件就会开始读取随身 WiFi 的分区信息。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135353.webp)
+![img](/img/posts/5c322e5abb12c664.webp)
 
 QPT 软件左侧的 Log 窗口，也会显示当前的状态，需要等一段时间。
 
 当读取完成后，软件左下角会显示「process pass」字样，左侧 Log 窗口会显示「OK」，partition 列表也会显示出所有的分区，还会自动从「Scan」切换到「Backup」。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135522.webp)
+![img](/img/posts/4fd4c579adb37328.webp)
 
 现在就可以在列表中，选择我们需要备份的分区了。
 
 比如这里选择 1 号 modem 分区，点击「Do Job」，选择文件的保存位置后，就开始备份了。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135571.webp)
+![img](/img/posts/a364214c4dcbd5ec.webp)
 
 同样的，通过观察左侧 Log 窗口与左下角的信息，就可以确定现在的状态。
 
 用相同的操作，依次备份一下：modem，modemst1，modemst2，fsg 分区。其中「modem 分区」生成的备份文件名为「NON-HLOS.bin」。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135024.webp)
+![img](/img/posts/eca69ada2559e36f.webp)
 
 当然了，在 QPT 中我们也可以一键备份所有的分区。
 
 具体的操作，就是在读取到所有分区的信息后，不去选择具体的某一个分区，而是直接勾选右侧的「Backup All」，然后直接「Do Job」执行，这时候它就会把所有的分区都备份下来。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135952.webp)
+![img](/img/posts/c613d08aa5574e4d.webp)
 
 与 miko 的全量备份不同的是，QPT 的全备份是把每个分区存储为单个文件，而 miko 是打包在一个文件中。
 
@@ -257,7 +257,7 @@ QPT 软件左侧的 Log 窗口，也会显示当前的状态，需要等一段�
 
 与备份操作一样，还是首先在分区列表中选择需要恢复的分区，然后是勾选「Write」，然后 「Do Job」就可以了。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135128.webp)
+![img](/img/posts/b456240a5cffaa93.webp)
 
 9008 模式下的备份操作到这里就结束了。
 
@@ -269,21 +269,21 @@ QPT 软件左侧的 Log 窗口，也会显示当前的状态，需要等一段�
 
 备份完分区后，我们最好再来备份一下 QCN 文件，QCN 是 Qualcomm Calibration Network 的缩写，是用于存储和管理高通芯片基带模块的校准数据，而基带模块影响的就是设备的通信问题。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135559.webp)
+![img](/img/posts/bc412586b9bfbb63.webp)
 
 但是备份和恢复 QCN 文件，设备必须要有超级用户权限，也就是 root 权限，所有我们首先需要 root 随身WiFi。
 
 这里我们需要用到安卓远程桌面软件 ARDC，解压后即可直接使用。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135390.webp)
+![img](/img/posts/74b7b3baa2ef9356.webp)
 
 首先需要确定随身 WiFi 开启了 adb，但是因为 ARDC 软件会使用自带的 adb 程序，所以如果之前使用过 adb 命令，有可能会发生冲突，可以在任务管理器中，找到已有的 adb.exe 后台进程，选中后右键「结束任务」，之后就可用直接运行 ARDC.exe。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201124463.webp)
+![img](/img/posts/9c0cf7e3457092b6.webp)
 
 当成功连接后就会显示这个设置页面，跟安卓手机一样，可用直接在其中查看设备的各种信息。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135947.webp)
+![img](/img/posts/7eaffb3a3b254a80.webp)
 
 为了后续的操作，我们需要安装几个 APP。
 
@@ -291,7 +291,7 @@ QPT 软件左侧的 Log 窗口，也会显示当前的状态，需要等一段�
 
 在 ARDC 中安装 APP 很简单，只需要把 apk 文件拖进去就可以了，当显示 Success 就表示安装完成。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135916.webp)
+![img](/img/posts/2f10aa1de7895040.webp)
 
 可以用同样的方法，安装「ES 文件浏览器」与「Magisk 面具」应用。
 
@@ -299,7 +299,7 @@ QPT 软件左侧的 Log 窗口，也会显示当前的状态，需要等一段�
 
 我们选择刚才安装的「Launcher」后，点击「始终」按钮，就可以来到熟悉的桌面了。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135828.webp)
+![img](/img/posts/c68ed688d26fb5fd.webp)
 
 下面进行 root 操作。
 
@@ -307,87 +307,87 @@ QPT 软件左侧的 Log 窗口，也会显示当前的状态，需要等一段�
 
 所以我们首先把「boot.img」拖入到 ARDC 中，根据提示可以知道，它被保存在了 「/sdcard/Download」文件夹中。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135852.webp)
+![img](/img/posts/cd60b38ad9e40e50.webp)
 
 然后打开 Magisk 应用，当前的状态是：无法获取。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135067.webp)
+![img](/img/posts/31957ec189b177e6.webp)
 
 点击「安装 - 下一步 - 方式：选择并修补一个文件」，在跳出的路径中选择「Download」，选中刚才上传的「boot.img」，选择「标准安卓方式」，然后「开始」，当显示「完成！」后，可以看到修补后的 img 文件，也被保存在了 Download 文件夹中。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201136649.webp)
+![img](/img/posts/9bc13920f3e1ac2a.webp)
 
 鼠标右键返回到桌面，然后打开「ES文件管理器」，来到 「下载」也就是「Download」目录中，长按鼠标左键选中修补后的 img 文件，选择下方的 「重命名」操作，取一个方便一些的名称。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135758.webp)
+![img](/img/posts/c5a2139257902d86.webp)
 
 我这里修改为「magiskboot.img」，然后我们需要把这个文件传到电脑中。
 
 可以直接在 ARDC 右上角选择箭头「>>」，打开自带的 adb 命令窗口，在 CMD 中输入下面的命令后回车「adb pull /sdcard/Download/magiskboot.img」，也就是把修补后的文件拉取到 ARDC 所在的目录。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135807.webp)
+![img](/img/posts/31f813d916ba5563.webp)
 
 传输完成后，就可以在 ARDC 的目录中找到「magiskboot.img」。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201136777.webp)
+![img](/img/posts/bbf2fba410132d49.webp)
 
 这时候，只需要把这个修补后的 boot 文件，重新刷入到随身 WiFi 中。
 
 可以使用之前的 QPT 软件恢复 boot 分区，也可以直接使用 adb 命令，用「adb reboot bootloader」，让随身WiFi重启后进入 fastboot 模式，
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135864.webp)
+![img](/img/posts/15e06f8dabee0576.webp)
 
 然后「fastboot flash boot magiskboot.img」。写入完成后，使用「fastboot reboot」重启设备。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201124533.webp)
+![img](/img/posts/467763a2cbb3d5b3.webp)
 
 最后还是来到 ARDC ，打开 Magisk 应用，可以看到当前的 Migisk 版本号，并且最下面显示了这个按钮浮窗，就表示设备已经 root 成功了。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135444.webp)
+![img](/img/posts/ab57105a25004605.webp)
 
 为了后续 QCN 的顺利备份，我们首先要给命令行 shell 授予 root 权限。
 
 在 CMD 中输入「adb shell su」，回车后 ARDC 中会显示超级用户请求弹窗，只需要在倒计时结束前点击「允许」即可。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201136898.webp)
+![img](/img/posts/aaca31495e45be76.webp)
 
 如果错过了，也可以在 Magisk 中，来到下方的「盾牌」页面，
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135884.webp)
+![img](/img/posts/7b6d4e21bb5e0495.webp)
 
 重新给 Shell 授权超级用户权限。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201124715.webp)
+![img](/img/posts/f07c368287c2a2c3.webp)
 
 # **QPST：QCN 备份**
 
 好了，下面就进行 QCN 的备份，可以使用 QPST 软件。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135748.webp)
+![img](/img/posts/8ca411f71b12f4d1.webp)
 
 解压后进行安装，安装完成后在开始菜单选择 「QFIL」打开。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135224.webp)
+![img](/img/posts/db363db9442228d2.webp)
 
 这里需要连接设备的 901D 端口，所以我们要在命令行中输入「adb shell su」、「setprop sys.usb.config diag,adb」。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135137.webp)
+![img](/img/posts/3ef90dd3f2877df3.webp)
 
 执行后查看设备管理器，就会在端口中看到 901D 设备。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135256.webp)
+![img](/img/posts/042d285c89a73ee5.webp)
 
 然后在 QFIL 中点击「SelectPort」，选择识别到的设备。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135541.webp)
+![img](/img/posts/38b973b9931ffff9.webp)
 
 选择「Tools - QCN Backup Restore」，
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201136867.webp)
+![img](/img/posts/13d91624ab96d5e0.webp)
 
 这里需要选择备份文件，我们可以提前创建一个空的「.qcn」文件，然后在「QCN Backup Restore」中选择它，点击「Backup QCN」，就开始备份了。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201124212.webp)
+![img](/img/posts/4f631cfb6b4e161b.webp)
 
 恢复操作也是类似的。
 
@@ -397,7 +397,7 @@ QPT 软件左侧的 Log 窗口，也会显示当前的状态，需要等一段�
 
 备份 QCN 也可以使用「星海 SVIP」软件。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201136299.webp)
+![img](/img/posts/2d90881e54a0d06c.webp)
 
 这里简单介绍一下，星海 SVIP 解压后即可直接运行。
 
@@ -411,7 +411,7 @@ QPT 软件左侧的 Log 窗口，也会显示当前的状态，需要等一段�
 
 恢复操作同理，打开 901D 端口后，选择「写入QCN，一键执行」即可。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201135958.webp)
+![img](/img/posts/f75755b851f988c8.webp)
 
 这里再提醒一下大家，我备份 QCN 的过程中，因为我没有插 SIM 卡，随身 WiFi 自动重启了。长时间没有信号它就会自动重启，这时候备份的 QCN 就不是完整的，但是软件并不会提醒。所以建议大家在备份时，注意观察一下随身 WiFi 的状态，或者**多备份几次，确定备份的「.qcn」文件大小一致即可**。
 
@@ -439,13 +439,13 @@ QPT 软件左侧的 Log 窗口，也会显示当前的状态，需要等一段�
 
 这里面的设备序列号，和通过「adb devices 命令」查询到的是一样的。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201125200.webp)
+![img](/img/posts/a8612f04505203fb.webp)
 
 而其中大部分信息，也都是通过「getprop」命令获取到的。
 
 通过「adb shell」进入设备命令行，然后输入「getprop」命令可以看到会有很多属性。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201131806.webp)
+![img](/img/posts/14228d6063a90a3b.webp)
 
 为了快速过滤，也可以在 getprop 后面接上「| grep xxx」，就会过滤出只包含 grep 后面字符串的内容。
 
@@ -453,11 +453,11 @@ QPT 软件左侧的 Log 窗口，也会显示当前的状态，需要等一段�
 
 这其中就包含系统版本、cpu 型号、安卓版本等等。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201132223.webp)
+![img](/img/posts/68a1b7df1bc316a5.webp)
 
 而使用「grep ufi」，就会展示随身 WiFi 的各种配置信息，比如设备的切卡密码、后台登录密码等。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201125942.webp)
+![img](/img/posts/481dd83d8f533c4d.webp)
 
 而「getprop」命令所获取的大部分信息，其实都是从「build.prop」文件中获取到的。
 
@@ -475,7 +475,7 @@ system 分区根目录中的 build.prop.bakforspec
 
 system 分区下的 /vendor/Default/system/build.prop
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201132350.webp)
+![img](/img/posts/0d7157735be2f255.webp)
 
 这三个文件中的内容几乎都是一样的。
 
@@ -487,11 +487,11 @@ system 分区下的 /vendor/Default/system/build.prop
 
 当然也可以直接在设备的「adb shell」中，进入 system 文件夹，这里面也会找到 build.prop 文件，目录结构与 system.img 镜像文件是一样的。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201125866.webp)
+![img](/img/posts/daeee56d48c5ecbe.webp)
 
 使用「ls -l」命令，可以看到对于一般用户「build.prop」文件的权限是只读，只有 root 用户才有写权限。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201125988.webp)
+![img](/img/posts/bdceb0bb7a76b502.webp)
 
 所以我们查看和修改「build.prop」文件，只需要从 system.img 中解压出来即可。
 
@@ -499,21 +499,21 @@ system 分区下的 /vendor/Default/system/build.prop
 
 这里以开启 adb 为例，用记事本打开「build.prop」文件，找到含有 sys.usb.config 的配置项，
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201125971.webp)
+![img](/img/posts/9376abe910c16115.webp)
 
 如果你的设备没有开启 adb，就在最后添加「, adb」即可。
 
 同样的操作把三个「build.prop」文件都修改了。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201125361.webp)
+![img](/img/posts/ca33bf7d513e4252.webp)
 
 然后打开「DiskGenius」软件，把「system.img」镜像文件拖进去，选中「镜像分区」，切换到「浏览文件」，然后依次把刚才修改过的「build.prop」文件，拖到对应的位置，直接替换即可。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201133529.webp)
+![img](/img/posts/3f58df298d025ec8.webp)
 
 替换完成后，把设备进入 9008 模式，用 QPT 软件恢复 system 分区，恢复完成后重新插拔随身 WiFi，重启后 adb 就会打开了。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201125612.webp)
+![img](/img/posts/772c967dc80741f8.webp)
 
 build.prop 中的其它配置也是同理，比如 WiFi 名称，WiFi密码，后台地址。
 
@@ -525,17 +525,17 @@ simsw_pw=0 是「sim switch password」切卡不需要密码，改成 1 就需�
 
 而切卡密码也可以直接在 simswitchpword 这里面进行查看和修改。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201133736.webp)
+![img](/img/posts/c02201518771f35e.webp)
 
 而且大部分设备默认是开启 adb 的，就可以直接使用「adb reboot bootloader」进入 fastboot 模式。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201125643.webp)
+![img](/img/posts/ea97c8bb50df0de3.webp)
 
 然后用「fastboot flash system system.img」，刷入修改后的 system 分区。
 
 刷写完成后 fastboot reboot 重启就可以了。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201126052.webp)
+![img](/img/posts/0fa7a1626a11d128.webp)
 
 # **改串**
 
@@ -549,11 +549,11 @@ imei 串号与设备是一一对应的。
 
 来到星海SVIP软件，选中「高通 - 联机 - 选中打开原机 QCN- 一键执行」。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201126619.webp)
+![img](/img/posts/371baebf71cd60d6.webp)
 
 选择之前备份的 qcn 文件打开，就会在左侧窗口看到设备的串号。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201126552.webp)
+![img](/img/posts/fe7fe72e0d7f1e0c.webp)
 
 然后勾选「一键改写 QCN」，在串号 1 与串号 2 中都填写要修改的 imei 号。
 
@@ -561,13 +561,13 @@ imei 号是 15 位数字，可以随便填写，也可以在原有的串号上�
 
 填写完成后点击「一键执行」，然后会提示修改后的 QCN 文件保存位置。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201133775.webp)
+![img](/img/posts/77cd5f1d1172468c.webp)
 
 然后就是恢复 qcn 的操作。
 
 上一篇文章已经提到过，就是先执行「高通强开 1 - 写入 QCN - 一键执行」，等待 QCN 导入完成就可以了。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201133869.webp)
+![img](/img/posts/674f5e6ff0f75404.webp)
 
 除了使用星海 SVIP 以外，还可以直接使用 am 命令进行修改。
 
@@ -577,7 +577,7 @@ imei 号是 15 位数字，可以随便填写，也可以在原有的串号上�
 
 命令中 imei 后面就是要修改的串号（15 位），然后重启设备即可。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201126582.webp)
+![img](/img/posts/b35aeba4b95bd4c2.webp)
 
 但是我的设备，板号丝印为 UFI103S_V05，在改完 imei 号后，进入后台会发现 4G 网络掉线。
 
@@ -591,25 +591,25 @@ imei 号是 15 位数字，可以随便填写，也可以在原有的串号上�
 
 如果你不想让它重启也可以改成 no，修改完成后重新刷入 system 分区就可以了。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201126532.webp)
+![img](/img/posts/2d5eb688ffdf6522.webp)
 
 我这里还尝试了直接将修改后的 build.prop 文件，push 到随身 WiFi 中，
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201126114.webp)
+![img](/img/posts/099fc3ad7873934b.webp)
 
 然后 su 切换到 root 用户，使用 cp 命令把修改后的 build.prop 文件，直接复制到 system 文件夹中替换。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201126395.webp)
+![img](/img/posts/dba4d7e2dfd1c030.webp)
 
 用 cat 命令查看确实已经修改了。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201133998.webp)
+![img](/img/posts/4d5faaf2708df29d.webp)
 
 然后 adb reboot 重启设备，也可以达到同样的效果。
 
 最后成功修改了 IMEI 串号，随身 WiFi 也能正常使用。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201126386.webp)
+![img](/img/posts/945b11a9a8cb46eb.webp)
 
 # **短信转发**
 
@@ -617,15 +617,15 @@ imei 号是 15 位数字，可以随便填写，也可以在原有的串号上�
 
 打开 ARDC 软件，然后安装短信转发器（smsforwarder）应用，安装完成后打开。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201133459.webp)
+![img](/img/posts/a24e35fd3591d2fd.webp)
 
 首先来到「发送通道」，点击右上角的「+」号。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201126212.webp)
+![img](/img/posts/7fe587902bb98e52.webp)
 
 选择一个转发短信的途径，我这里选择的是电子邮箱，其它的大家可以自行尝试。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201133478.webp)
+![img](/img/posts/18117c586ca40ea1.webp)
 
 > 它的原理就是短信转发器，在后台检测到 sim 卡收到了短信，然后就利用你授权登录的账号，给你指定的接收账号发送消息。
 
@@ -635,19 +635,19 @@ imei 号是 15 位数字，可以随便填写，也可以在原有的串号上�
 
 官方也都会有相应的教程。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201126631.webp)
+![img](/img/posts/86ee48ad317891f6.webp)
 
 发件人昵称随便填写，收件地址就是接收信息的邮件地址，可以跟发件邮箱是同一个（自己给自己发），还可以同时填写多个邮箱地址，邮件主题可以直接从下面选择标签。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201133441.webp)
+![img](/img/posts/57f18c5c02f1f4cf.webp)
 
 填写完成后点击「测试」。只要账号和密码都填写正确，这时候你的收件邮箱就会收到一条测试邮件。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201133129.webp)
+![img](/img/posts/7dca73dac7c1daba.webp)
 
 保存后来到「转发规则」，同样是点击右上角的「+」号。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201126126.webp)
+![img](/img/posts/d538b3f0d4570c15.webp)
 
 发送通道选择刚才创建的，然后默认匹配全部卡槽。
 
@@ -657,7 +657,7 @@ imei 号是 15 位数字，可以随便填写，也可以在原有的串号上�
 
 点击右下角的测试，随便填写一个号码和短信内容测试一下，能收到对应的邮件就表示配置成功了。
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202510201126541.webp)
+![img](/img/posts/3a7ce93f4b66769a.webp)
 
 我使用的是电信卡，测试邮件我都成功收到了。
 

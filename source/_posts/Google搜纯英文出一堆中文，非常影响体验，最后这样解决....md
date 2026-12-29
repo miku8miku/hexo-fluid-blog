@@ -13,13 +13,13 @@ tags: [Google搜索, 搜索优化, 翻墙技巧]
 
 **可我故意用英文搜就是为了找英文的内容。**
 
-![Google搜索结果中出现大量中文内容](https://cdn.bili33.top/gh/miku8miku/images@main/202601121129488.png)
+![Google搜索结果中出现大量中文内容](/img/posts/620061881ab4fdef.webp)
 
 ## 问题原因
 
 经过了搜索和研究，发现原来跟挂的节点有关影响到了地区设置，导致Google根据地理位置返回了更多中文内容。
 
-![地区设置影响搜索结果](https://cdn.bili33.top/gh/miku8miku/images@main/202601121129470.png)
+![地区设置影响搜索结果](/img/posts/85c01c697e24ad8d.webp)
 
 ## 简单解决方案
 
@@ -624,9 +624,9 @@ const observer = new MutationObserver(function (mutations) {
 observer.observe(document.body, { childList: true, subtree: true });
 ```
 
-![](https://cdn.bili33.top/gh/miku8miku/images@main/202601121129009.png)![img](https://linux.do/uploads/default/original/4X/b/5/6/b5611761049480160e5d27857301b6d40afaf21e.png)![image-20260112113006403](https://cdn.bili33.top/gh/miku8miku/images@main/202601121130447.png)
+![](/img/posts/85c01c697e24ad8d.webp)![img](https://linux.do/uploads/default/original/4X/b/5/6/b5611761049480160e5d27857301b6d40afaf21e.png)![image-20260112113006403](/img/posts/54143e10f27411ea.webp)
 
-![image-20260112113025670](https://cdn.bili33.top/gh/miku8miku/images@main/202601121130695.png)
+![image-20260112113025670](/img/posts/197d03d5f896bd6b.webp)
 
-![image-20260112112813508](https://cdn.bili33.top/gh/miku8miku/images@main/202601121128545.png)
+![image-20260112112813508](/img/posts/54143e10f27411ea.webp)
 

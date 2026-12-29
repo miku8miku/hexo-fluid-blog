@@ -57,7 +57,7 @@ JSVMP(JavaScript Virtual Machine Protection,JS 代码虚拟化保护)是 **一�
 - **`design.md`**:设计文档,AI 根据需求设计出一个方案
 - **`tasks.md`**:任务文档,AI 会根据设计文档列出下面它需要做的事
 
-![项目文档结构](https://cdn.bili33.top/gh/miku8miku/images@main/202604222333207.webp)
+![项目文档结构](/img/posts/8163bcedf25e5e6e.webp)
 
 ## 2.2 分析启动
 

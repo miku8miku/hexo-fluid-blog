@@ -43,7 +43,7 @@ https需要CA证书，之前文章说的中间人需要对客户端伪装成真�
 
 首先，了解一下什么是https的单双向验证，主要说一下双向验证，双向验证相比较单向验证，增加了服务端对客户端的认证
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121425743.png)
+![img](/img/posts/1ce940f98439a6bd.webp)
 
 双向认证详细过程如下：
 
@@ -56,7 +56,7 @@ https需要CA证书，之前文章说的中间人需要对客户端伪装成真�
 - 客户端用自己的C_私钥去解密选好的加密方案，客户端生成一个随机数（密钥F），用刚才等到的服务端B_公钥去加密这个随机数形成密文，发送给服务端。
 - 服务端和客户端在后续通讯过程中就使用这个密钥F进行通信了。和之前的非对称加密不同，这里开始就是一种对称加密的方式
 
-![image-20251212142755330](https://cdn.bili33.top/gh/miku8miku/images@main//202512121427864.png)
+![image-20251212142755330](/img/posts/d89129296fafdab1.webp)
 
 ## 1.3 SSL Pinning
 
@@ -153,7 +153,7 @@ public X509Certificate[] getAcceptedIssuers() {
 }
 ```
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121427130.png)
+![img](/img/posts/5407c1ebe3259907.webp)
 
 通常系统信任的证书会被安装在以下的目录中：
 
@@ -174,7 +174,7 @@ final HostnameVerifier hostnameVerifier = new HostnameVerifier() {@
 }
 ```
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121428416.png)
+![img](/img/posts/4abf341f347f7963.webp)
 
 # 0x02 工具
 
@@ -199,7 +199,7 @@ final HostnameVerifier hostnameVerifier = new HostnameVerifier() {@
 
 打开电脑点击开启移动热点即可，如下：
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121428996.png)
+![img](/img/posts/99d99bce15a03d6a.webp)
 
 ### 2.1.1 Fiddler
 
@@ -267,22 +267,22 @@ Burp Suite 是用于攻击web 应用程序的集成平台，包含了许多工�
 - 点击Settings按钮
 - 入口无线和网络
 
-![image-20251212143005883](https://cdn.bili33.top/gh/miku8miku/images@main//202512121430054.png)
+![image-20251212143005883](/img/posts/55421bee79e88948.webp)
 
 - 移动网络
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121429645.png)
+![img](/img/posts/7ff5032d07f9eb3f.webp)
 
 - 接入点名称(APN)
 - 新建APN
 - 在Edit access point（编辑接入点）界面中，分别填入代理和端口（填写APN，IP填上电脑查看到的ip，端口随便(只要Burp配置的时候配置成该端口就行)，apn其他相关信息参考本机默认apn设置）
 - 代理设置完成后，会出现如下图所示的界面
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121430104.png)
+![img](/img/posts/8aee48df7003dfd1.webp)
 
 - Burp配置对应的代理（手机中配置的IP和端口）IP以及端口
 
-![image-20251212143057950](https://cdn.bili33.top/gh/miku8miku/images@main//202512121430122.png)
+![image-20251212143057950](/img/posts/a8b7d4dbf0581023.png)
 
 #### 2.1.3.2 通过Wi-Fi设置代理
 
@@ -291,17 +291,17 @@ Burp Suite 是用于攻击web 应用程序的集成平台，包含了许多工�
 - 选择已连接的Wi-Fi网络
 - 长按直至弹出上下文菜单，点击修改网络
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121431873.png)
+![img](/img/posts/919eb98dd7a72593.webp)
 
 - 勾选【显示高级选项】，然后代理选项下拉框中选择【手动】，然后配置代理主机IP和端口
 
-![image-20251212143154087](https://cdn.bili33.top/gh/miku8miku/images@main//202512121431273.png)
+![image-20251212143154087](/img/posts/cc0cd4cbd77f613a.webp)
 
 - 保存设置，并确认代理信息
 
 可能会提示证书不正确，浏览器无法对这个证书发行者进行认证，从而触发了一个证书警告。为了绕过证书警告和HSTS，访问`http://burp/`下载CA证书，安装Burp 的PortSwigger CA 证书，通过将证书添加到设备的受信任证书存储区，就能“欺骗”应用，使其误认为Burp的证书是可信的。
 
-![image-20251212143236025](https://cdn.bili33.top/gh/miku8miku/images@main//202512121432223.png)
+![image-20251212143236025](/img/posts/1b87754a14bb1c99.webp)
 
 把.der后缀改为.cer，然后将证书文件保存到安卓文件系统中，使用下面的命令安装证书：
 
@@ -313,7 +313,7 @@ adb push cacert.cer /mnt/sdcard
 
 最后想查看是否安装成功，可进入受信任的凭据里面来查看证书是否安装成功：
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121432853.png)
+![img](/img/posts/790463eeb90bb8c0.webp)
 
 ### 2.1.4 Wireshark
 
@@ -356,9 +356,9 @@ Android7抓包问题，解决方法：
 
 1. 导出Burp的证书后，使用openssl来做一些改动，最后上传到`/system/etc/security/cacerts`
 
-![image-20251212143332551](https://cdn.bili33.top/gh/miku8miku/images@main//202512121433765.png) 
+![image-20251212143332551](/img/posts/c3f3675b2b60495a.webp)
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121433580.png)
+![img](/img/posts/c23ce676a237711a.webp)
 
 ```
 root@kali:~# openssl x509 -inform DER -in cert-der.crt -out PortSwiggerCA.pem
@@ -368,7 +368,7 @@ root@kali:~# mv PortSwiggerCA.pem 9999.0
 
 1. adb传输文件报错`couldn‘t create file：Read-only file system`解决方法
 
-![image-20251212143436278](https://cdn.bili33.top/gh/miku8miku/images@main//202512121434395.png)
+![image-20251212143436278](/img/posts/da3b88c67b33a966.webp)
 
 ```
 D:\>adb shell
@@ -389,11 +389,11 @@ D:\>adb push 9999.0 /system/etc/security/cacerts
 D:\>adb shell chmod 644 /system/etc/security/cacerts/9999.0
 ```
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121434016.png)
+![img](/img/posts/524108513648bd9e.webp)
 
 再次输入adb push就能正常传输文件
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121434044.png)
+![img](/img/posts/7386f65efe0646e6.webp)
 
 ### 2.1.6 Android10 抓包问题解决
 
@@ -511,7 +511,7 @@ pip3 install frida-tools
 
 ADB的集合工具包，用Android Studio里面的就好了，方便快捷：https://developer.android.google.cn/studio/
 
-![image-20251212143512546](https://cdn.bili33.top/gh/miku8miku/images@main//202512121435756.png)
+![image-20251212143512546](/img/posts/df417a51e9ad8f0c.webp)
 
 - 打开开发者选项里的USB调试
 
@@ -547,7 +547,7 @@ chmod 777 frida-server-15.1.21-android-x86
 ./frida-server-15.1.21-android-x86
 ```
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121435837.png)
+![img](/img/posts/4cc88766b86ba8a4.webp)
 
 **注**：有些APP会检测本地是否启动了frida-server，以及监听是否开启了27042端口。有反调试的话，可以将名字重新改成别的，fshbbx86之类的，以及更改端口，此处不介绍反检测绕过的知识，感兴趣的同学可以私下自行了解
 
@@ -575,11 +575,11 @@ adb forward tcp:38089 tcp:38089
 
 按下每个按钮将发送具有相应配置的HTTP请求，按钮最初或在请求中时为紫色，然后在请求成功（绿色）/失败（红色）或(带有相应的图标，并弹出错误消息以显示失败)
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121435364.png)
+![img](/img/posts/6120dd6b049ef59a.webp)
 
 配置Wi-Fi通过Burp抓包后，再次点击对应的案例，颜色变咯，(宝ᴗ宝)们
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121435139.png)
+![img](/img/posts/710e1f8c310127b2.webp)
 
 - 下载hook的JS（命名为：fridascript.js）脚本，并上传到Android设备中
 
@@ -734,7 +734,7 @@ Java.perform(function() {
 frida-ps -U
 ```
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121435294.png)
+![img](/img/posts/5b4159f4369343d2.webp)
 
 以上查看app包，显示出来太多了，你根本不知道哪个才是我们需要的包名，可以使用下面的命令查看
 
@@ -764,7 +764,7 @@ adb shell pm list packages --user ：根据用户id查询用户的空间的所�
 adb shell "dumpsys window | grep mCurrentFocus"
 ```
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121435729.png)
+![img](/img/posts/ebd32a9f9d1c349c.webp)
 
 - 通过ps命令找到要注入的，正在运行APP的package name
 
@@ -772,17 +772,17 @@ adb shell "dumpsys window | grep mCurrentFocus"
 ps | grep ech.httptoolkit.pinning_demo
 ```
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121436498.png)
+![img](/img/posts/23f74ff0d9edb93d.webp)
 
 ```
 frida -U -f tech.httptoolkit.pinning_demo -l D:\t\fridascript.js --no-paus
 ```
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121436008.png)
+![img](/img/posts/7d2dadd48151049e.webp)
 
 注意：这里是我脚本代码复制的时候出了点问题，重新复制一下国外大神的即可，如下：
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121436174.png)
+![img](/img/posts/425b76689e639fb5.webp)
 
 如上图，应用程序调用了四次SSLContext.init()，这意味着它验证了四个不同的证书
 
@@ -805,7 +805,7 @@ Java.perform(function() {
 
 Burp记得要设置代理，指向电脑的Burp监听端口，Burp即可截取到通信过程的包，如下：
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121438849.png)
+![img](/img/posts/b06f6208be88c40d.webp)
 
 **注**：另外一个脚本貌似效果更好一点，大家根据实际情况选择需求使用
 
@@ -958,27 +958,27 @@ button_SSL_PINNING_with_key.setOnClickListener(new View.OnClickListener() {
 
 ### 3.2.1 绕过方式：利用Frida对上述证书绑定进行动作Hook，阻断绑定
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121436093.png)
+![img](/img/posts/8a734726c03c8457.webp)
 
 开启抓包后，无法再成功发送HTTPS的请求
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121436583.png)
+![img](/img/posts/27953f3f71f6ec58.webp)
 
 adb shell logcat 查看一下
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121436986.png)
+![img](/img/posts/40652bd7d78f6f22.webp)
 
 关键报错信息：`javax.net.ssl.SSLHandshakeException: java.security.cert.CertPathValidatorException: Trust anchor for certification path not found`
 
 原因是Burp自签名证书没有经过CA认证，抛出的异常，那么绕过的方案就是忽略https的证书校验，需要hook掉OpenSSLSocketImpl
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121436344.png) 
+![img](/img/posts/a65133567d630337.webp)
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121436840.png)
+![img](/img/posts/ec745b6a5c2aa6a8.webp)
 
 hook掉https的校验后，可以看到成功hook掉bing.com的SSLSocketFactory校验，但baidu的公钥是失败了，接着看看日志
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121437034.png) ![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121437512.png)
+![img](/img/posts/2ff95cbfeb36708e.webp) ![img](/img/posts/92f2f9fbeaf54392.webp)
 
 - **SSL Pinning（代码校验）JS 脚本**
 
@@ -1217,7 +1217,7 @@ HttpCanary，手机抓包大师，最强Android抓包工具。无需ROOT权限�
 
 太极Xposed针对有些app的话，太极-阴不适用，只能太极-阳
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121437014.png)
+![img](/img/posts/86b9cf3b545c796e.webp)
 
 此外，VirtualApp是一款运行于Android系统的沙盒产品，可以理解为轻量级的“Android虚拟机”。其产品形态为高可扩展，可定制的集成SDK，您可以基于VA或者使用VA定制开发各种看似不可能完成的项目。VA目前被广泛应用于插件化开发、无感知热更新、云控自动化、多开、手游租号、手游手柄免激活、区块链、移动办公安全、军队政府保密、手机模拟信息、脚本自动化、自动化测试等技术领域。
 
@@ -1286,11 +1286,11 @@ VitualXposed可以在不需要设备root的情况下，修改App的行为。此�
 
 将VitualXposed安装到真机中，点击应用按钮->添加应用，将要调试的App、JustTrustMe.apk进行安装
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121437238.png)
+![img](/img/posts/d9be80b22325006b.webp)
 
 打开Xposed，选择左上角导航栏->模块，勾选JustTrustMe
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121437177.png)
+![img](/img/posts/536ad81f86bf3a33.webp)
 
 重启VitualXposed应用，重新打开APP，通过Fiddler抓包，可以看到App请求正常，https请求能抓到
 
@@ -1407,7 +1407,7 @@ $ wireshark /pcpath/capture.pcap
 
 使用Burp的透明代理模式，在BurpSuite中监听80和443这两个端口，并且将其设置为透明代理模式：
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121437632.png)
+![img](/img/posts/962ff9cd954d4b71.webp)
 
 打开模拟器，输入以下命令开启DNAT转发，将Android中的所有流量转发给Burp：
 
@@ -1425,7 +1425,7 @@ iptables -t nat -A OUTPUT -d 0.0.0.0/0 -p tcp -j DNAT --to 172.20.10.3（模拟�
 
 apkshell 查一下壳，App是否有加固：https://github.com/bin-maker/apkshell
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121438219.png)
+![img](/img/posts/ade782b11f88d356.webp)
 
 提示该App并没有加固，但不一定是用的国内或常规的加壳方式，可能还需要结合手工判断是否加固。如果加壳了，还要先脱壳，脱壳的方法很多，机脱/手脱/半手脱 等等，大部分脱壳都是从内存、从Android源码层Hook的一键式脱壳，不过像最新企业bb等加固，则要用静态手脱
 
@@ -1443,11 +1443,11 @@ java -jar apktool.jar d -f pinning-demo.apk -o pinning-demo
 android:debuggable="true" android:networkSecurityConfig="@xml/network_security_config"
 ```
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121438148.png)
+![img](/img/posts/4f0ccc56d1f9d67a.webp)
 
 ebuggable="true" 是开启允许我们调试，方便打印输出日志，networkSecurityConfig 是Android 7.0新增的安全功能，允许我们在不修改App应用本身代码的情况下，来自定义管理网络安全配置文件：
 
-![img](https://cdn.bili33.top/gh/miku8miku/images@main//202512121438334.png)
+![img](/img/posts/b23750917f3a0f24.webp)
 
 下面介绍一下网络安全配置文件的一些信息
 

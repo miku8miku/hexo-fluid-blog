@@ -22,23 +22,23 @@ tags: [AI接口, 逆向分析, API研究, 技术探索]
 
 1. 打开[智谱清言](https://chatglm.cn/)
 
-![image-20260212211004036](https://cdn.bili33.top/gh/miku8miku/images@main/202602122110093.png)
+![image-20260212211004036](/img/posts/b283a08a8ddc6ec6.webp)
 
 
 
 1. 打开控制台
    按下 F12，找到网络 (network)
 
-   ![image-20260212211025558](https://cdn.bili33.top/gh/miku8miku/images@main/202602122110760.png)
+   ![image-20260212211025558](/img/posts/d7d42ca9564b1e60.webp)
 
 2. 和 AI 对话
    可以看到立即出现了
 
-   ![image-20260212211047131](https://cdn.bili33.top/gh/miku8miku/images@main/202602122110168.png)
+   ![image-20260212211047131](/img/posts/60562fd6f3c47e14.webp)
 
    这种 stream 流，或者是其他的，但是我们可以通过这个列表来分析，p.gif 肯定不可能吧，图像、音频、JS 全忽略就行。
 
-   ![image-20260212211129390](https://cdn.bili33.top/gh/miku8miku/images@main/202602122111462.png)
+   ![image-20260212211129390](/img/posts/56fa5acedf55d9dd.webp)
 
    我们接着观察这三个快，组合起来，得到信息（保存为一个 txt 文件）：
 
@@ -59,7 +59,7 @@ SSE
 
 tips:
 
-![image-20260212211142173](https://cdn.bili33.top/gh/miku8miku/images@main/202602122111257.png)
+![image-20260212211142173](/img/posts/664855b2c2535f3f.webp)
 
 
 确保是视图已分析
@@ -89,7 +89,7 @@ tips:
 
 tips：出现 “在已在调试程序中暂停” 的解决方法：
 
-![image-20260212211152841](https://cdn.bili33.top/gh/miku8miku/images@main/202602122111917.png)
+![image-20260212211152841](/img/posts/3c4a140bf1f43781.webp)
 
 
 
@@ -131,7 +131,7 @@ https://zpqy.cn-wulanchabu.log.aliyuncs.com/logstores/front/track?APIVersion=0.6
 
 AI 真好用，有问题直接文 AI，先按照 1 中得到配置，之后给 AI，看 AI 写程序：
 
-![image-20260212211209418](https://cdn.bili33.top/gh/miku8miku/images@main/202602122112499.png)
+![image-20260212211209418](/img/posts/176fb7ed2912a6f9.webp)
 
 
 
@@ -139,13 +139,13 @@ AI 真好用，有问题直接文 AI，先按照 1 中得到配置，之后给 A
 
 之后再把它给的配置模板喂给他并且找到：
 
-![image-20260212211223815](https://cdn.bili33.top/gh/miku8miku/images@main/202602122112947.png)
+![image-20260212211223815](/img/posts/a1e3663404e72d2b.webp)
 
 
 
 复制下来，让 AI 写个模板提取器。
 
-![image-20260212211242202](https://cdn.bili33.top/gh/miku8miku/images@main/202602122112275.png)
+![image-20260212211242202](/img/posts/14e0dc0af4b8774f.webp)
 
 ------
 
@@ -157,7 +157,7 @@ OK，我们得到了 config.json.
 但是如果这时候再发一篇文章那就是纯水了啊啊
 so，我们只能尝试分析 JS，
 
-![image-20260212211258466](https://cdn.bili33.top/gh/miku8miku/images@main/202602122112531.png)
+![image-20260212211258466](/img/posts/a19ad86f1eac665c.webp)
 
 
 
@@ -174,7 +174,7 @@ so，我们只能尝试分析 JS，
 
 我们继续分析
 
-![image-20260212211310901](https://cdn.bili33.top/gh/miku8miku/images@main/202602122113981.png)
+![image-20260212211310901](/img/posts/1aaf627cf4d439e2.webp)
 
 
 我们通过这两个标签定位。

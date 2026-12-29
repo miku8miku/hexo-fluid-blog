@@ -66,9 +66,9 @@ AI 应当负责**编写测试、运行测试、根据报错自行修复**的全�
 既然 AI 无法操作 QQ 客户端，**我们能否为它做一个基于命令行的模拟器？**
 
 基于这个想法，我开发了一个 **AstrBot CLI 测试平台**。
-![image-20260407172335372](https://cdn.bili33.top/gh/miku8miku/images@main/202604071723416.png)
+![image-20260407172335372](/img/posts/5f5d2dd89e416540.webp)
 
-![image-20260407172346383](https://cdn.bili33.top/gh/miku8miku/images@main/202604071723454.png)
+![image-20260407172346383](/img/posts/7e63d4004628eb0b.webp)
 
 它能让 Claude Code 直接在命令行里模拟发送消息、接收回复、甚至重启服务。
 
@@ -86,13 +86,13 @@ AI 应当负责**编写测试、运行测试、根据报错自行修复**的全�
 
 
 
-![image-20260407172401393](https://cdn.bili33.top/gh/miku8miku/images@main/202604071724452.png)
+![image-20260407172401393](/img/posts/37f4fa21c5e5c424.webp)
 
 
 
 *左侧为 CLI 测试平台，右侧为 Claude Code 正在自主测试与修复*
 
-![image-20260407172412161](https://cdn.bili33.top/gh/miku8miku/images@main/202604071724214.png)
+![image-20260407172412161](/img/posts/4cb69a0ffd2a2b6d.webp)
 
 *AI 自主工作 35 分钟，最终通过所有测试用例，且通过端到端测试，还有写其他插件的时候经常就是 AI 自己工作一个小时左右直接产出可用的项目。*
 
@@ -144,7 +144,7 @@ AI 应当负责**编写测试、运行测试、根据报错自行修复**的全�
 
 **针对你的项目特性，构建一个能让 AI 操作的 CLI 平台。**
 
-![image-20260407172420728](https://cdn.bili33.top/gh/miku8miku/images@main/202604071724782.png)
+![image-20260407172420728](/img/posts/b41255a875f11074.webp)
 
 虽然这需要初期的一点开发成本，但它赋予了 AI 端到端测试的能力，从而可以极大解放开发者。这块属于基础设施的建设。
 
@@ -174,7 +174,7 @@ AI 应当负责**编写测试、运行测试、根据报错自行修复**的全�
 
 
 
-![image-20260407172427873](https://cdn.bili33.top/gh/miku8miku/images@main/202604071724919.png)
+![image-20260407172427873](/img/posts/4a5d337cdbda62c1.webp)
 
 *注：提示词并不需要写的有多么高大上，关键的是如何引导 AI 高效的工作，关键的是其中的思想*
 

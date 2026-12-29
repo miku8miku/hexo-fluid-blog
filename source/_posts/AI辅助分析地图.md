@@ -51,7 +51,7 @@ GET https://www.amap.com/detail/get/detail?id={poi_id}
 
 ## 2.2 请求头参数
 
-![请求头参数](https://cdn.bili33.top/gh/miku8miku/images@main/202604222339536.webp)
+![请求头参数](/img/posts/433fd13175b7fb0e.webp)
 
 其中最核心的参数是 `bx-ua`，参数 `x-dc` 测试不携带虽然也能成功，但是这个参数也是必要的，因为服务端也会验 `x-dc` 参数，只不过你少量请求不封你而已。这里面有一点要特别说明：高德地图需要登录，不登录请求几次就会弹出登录界面，而且不登录情况下接口的 curl 请求可能重发一次就失效了。
 
@@ -61,11 +61,11 @@ GET https://www.amap.com/detail/get/detail?id={poi_id}
 
 浏览器中的加载顺序：
 
-![加载顺序](https://cdn.bili33.top/gh/miku8miku/images@main/202604222339361.webp)
+![加载顺序](/img/posts/8d12f92ce98feabb.webp)
 
 关键调用链（main.js 中）：
 
-![关键调用链](https://cdn.bili33.top/gh/miku8miku/images@main/202604222339900.webp)
+![关键调用链](/img/posts/534ca9d11a9c65b5.webp)
 
 ## 2.4 bx-ua 生成分析
 
@@ -117,7 +117,7 @@ webTracker.init({
 
 **补环境方案：**
 
-![补环境方案](https://cdn.bili33.top/gh/miku8miku/images@main/202604222339149.webp)
+![补环境方案](/img/posts/9cbabfe4ce111dc9.webp)
 
 **mapTracker VM 循环执行顺序：**
 
@@ -150,7 +150,7 @@ p() [send hook]
 
 ## 2.6 效果展示
 
-![效果展示](https://cdn.bili33.top/gh/miku8miku/images@main/202604222339691.webp)
+![效果展示](/img/posts/f1a426178b1e4dcb.webp)
 
 ## 2.7 AI + 补环境方案
 

@@ -1,7 +1,7 @@
 ---
 title: Vibe Coding：快速原型与工程化的平衡
 date: 2026-04-04 14:32:00
-index_img: https://cdn.bili33.top/gh/miku8miku/images@main/202604041433514.png
+index_img: /img/posts/68e53a2164ed24c5.webp
 category: AI应用
 tags:
   - AI编程
@@ -12,7 +12,7 @@ math: false
 mermaid: false
 ---
 
-![image-20260404143242214](https://cdn.bili33.top/gh/miku8miku/images@main/202604041433514.png)
+![image-20260404143242214](/img/posts/5a93250b9e59718a.png)
 
 
 
@@ -21,7 +21,7 @@ mermaid: false
 但真正把项目往工程化方向推进时，问题马上就出来了：代码腐化得太快。
 AI 产出真的太快了，就像玩俄罗斯方块一直按着下键，错误快速堆积，后期调整就像在仅剩的五六行里小心翼翼地调整越掉越快的方块。以前可以气定神闲地观察代码仓库逐渐演变，现在像是一瞬间给人端上来一个莫名其妙的黑暗料理，干预都来不及。
 
-[![image-20260404143358522](https://cdn.bili33.top/gh/miku8miku/images@main/202604041433570.png)image250×459 14.1 KB](https://cdn3.linux.do/original/4X/5/e/9/5e9d3034091133f9e37d52ccbff149c039bd4981.png)
+[![image-20260404143358522](/img/posts/90094bdc8b77038b.webp)image250×459 14.1 KB](https://cdn3.linux.do/original/4X/5/e/9/5e9d3034091133f9e37d52ccbff149c039bd4981.png)
 
 
 
@@ -154,7 +154,7 @@ API 契约看哪份文件
 
 > 棘轮一词出自我前两天刷抖音被科普的自行车实现单向踩踏的机械结构，这里意指只允许单方面向好
 
-![744](https://cdn.bili33.top/gh/miku8miku/images@main/202604041439879.gif)
+![744](/img/posts/797f9de573b4aef0.gif)
 
 
 

@@ -31,7 +31,7 @@ graph TD
 
 Fiddler 是客户端和服务器之间的代理工具，通过打断点可以在请求和响应过程中查看或篡改数据。在测试时可以绕过前端，直接测试后端的反应。主要分为两种断点类型：请求后拦截和响应前拦截。
 
-![Fiddler断点功能界面](https://cdn.bili33.top/gh/miku8miku/images@main/202601122231840.png)
+![Fiddler断点功能界面](/img/posts/5939d7a498063bcd.webp)
 
 ### 详细介绍
 
@@ -77,7 +77,7 @@ Fiddler 是客户端和服务器之间的代理工具，通过打断点可以在
 
 **1.** 在 Fiddler 中**设置开启请求后拦截**：Rules → Automatic Breakpoints → Before Requests
 
-![设置请求后拦截](https://cdn.bili33.top/gh/miku8miku/images@main/202601122231549.png)
+![设置请求后拦截](/img/posts/7799b9714e55e2c5.webp)
 
 **2.** 然后前往要验证的网站尝试登录，输入账号密码并点击登录
 
@@ -88,7 +88,7 @@ http://192.168.xx.xx:8080/cms/manage/login.do
 AI写代码
 ```
 
-![登录请求被拦截](https://cdn.bili33.top/gh/miku8miku/images@main/202601122231319.png)
+![登录请求被拦截](/img/posts/75b56528e8fa81f4.webp)
 
 **3.** 再打开 Fiddler，就可以看到这个登录请求已被拦截。
 
@@ -100,15 +100,15 @@ AI写代码
 
 > 示例：将原有密码 123456 改为 66666666
 
-![修改密码参数](https://cdn.bili33.top/gh/miku8miku/images@main/202601122231905.png)
+![修改密码参数](/img/posts/d627ef73e6d6602f.webp)
 
 **5.** 得到篡改后的响应结果
 
-![篡改后的响应结果](https://cdn.bili33.top/gh/miku8miku/images@main/202601122231950.png)
+![篡改后的响应结果](/img/posts/b084b4ae1a7c51cc.webp)
 
 #### 解开拦截
 
-![解除拦截操作](https://cdn.bili33.top/gh/miku8miku/images@main/202601122231535.png) 
+![解除拦截操作](/img/posts/34f92e16c62593a3.webp)
 
  
 
@@ -128,23 +128,23 @@ AI写代码
 http://192.168.xx.xx:8080/cms/manage/login.do
 ```
 
-![登录请求被拦截](https://cdn.bili33.top/gh/miku8miku/images@main/202601122231319.png)
+![登录请求被拦截](/img/posts/75b56528e8fa81f4.webp)
 
 **3.** 打开 Fiddler，发现响应回来的数据已获取到，但被拦截了，没有返回给客户端
 
-![响应数据被拦截](https://cdn.bili33.top/gh/miku8miku/images@main/202601122233114.png)
+![响应数据被拦截](/img/posts/dbb96da534db5dc4.webp)
 
 **4.** 篡改服务器响应回传给客户端的数据
 
-![篡改响应数据](https://cdn.bili33.top/gh/miku8miku/images@main/202601122231241.png) 
+![篡改响应数据](/img/posts/8b770ca2a2479eac.webp)
 
 **5.** 请求响应通道畅通无阻，但响应回传给客户端的数据被篡改为登录失败，因此页面仍然无法登录
 
-![篡改响应后页面状态](https://cdn.bili33.top/gh/miku8miku/images@main/202601122231421.png)
+![篡改响应后页面状态](/img/posts/7d26eb57200fac69.webp)
 
 #### 解开拦截
 
-![解除响应拦截](https://cdn.bili33.top/gh/miku8miku/images@main/202601122231835.png) 
+![解除响应拦截](/img/posts/34f92e16c62593a3.webp)
 
 ### （三）局部拦截（断点）
 
@@ -154,15 +154,15 @@ http://192.168.xx.xx:8080/cms/manage/login.do
 
 **1.** 首先关闭全局请求和响应拦截，将其设置为 Disabled
 
-![关闭全局拦截](https://cdn.bili33.top/gh/miku8miku/images@main/202601122233088.png)
+![关闭全局拦截](/img/posts/fe3c97918a63caf7.webp)
 
 **2.** 登录系统，计划仅对用户管理模块进行断点操作，点击该模块，让 Fiddler 抓取相关数据
 
-![用户管理页面](https://cdn.bili33.top/gh/miku8miku/images@main/202601122231508.png) 
+![用户管理页面](/img/posts/ff359b9abf8f1b44.webp)
 
 **3.** 根据绿色标识找到查询用户的接口链接
 
-![查询用户接口链接](https://cdn.bili33.top/gh/miku8miku/images@main/202601122234042.png) 
+![查询用户接口链接](/img/posts/dc0f80d3b89db4be.webp)
 
 ##### 设置拦截
 
@@ -180,23 +180,23 @@ bpu http://192.168.xx.xx:8080/cms/manage/queryUserList.do
 >
 > 注：此接口即为上述获取到的查询用户接口
 
-![输入bpu命令](https://cdn.bili33.top/gh/miku8miku/images@main/202601122231061.png) 
+![输入bpu命令](/img/posts/5b1181e07dd3f64d.webp)
 
 **5.** 退出被测试系统的登录，重新登录后点击被拦截的用户管理系统接口，发现页面无法打开，资源已被拦截。
 
-![用户管理系统被拦截](https://cdn.bili33.top/gh/miku8miku/images@main/202601122231133.png)
+![用户管理系统被拦截](/img/posts/02ec3e526352424f.webp)
 
 ##### 修改或放行
 
 **6.** 对拦截的请求进行修改后再发送，如果不对请求进行修改而直接发送，被拦截的资源将被放行，页面可正常显示。
 
-![拦截请求处理界面](https://cdn.bili33.top/gh/miku8miku/images@main/202601122231232.png) 
+![拦截请求处理界面](/img/posts/e57b0055ed282a72.webp)
 
 ##### 页面验证
 
 **7.** 不修改任何参数，直接点击 Run to Completion 运行，则页面可以正常显示查询到的用户
 
-![用户管理页面](https://cdn.bili33.top/gh/miku8miku/images@main/202601122231508.png)
+![用户管理页面](/img/posts/ff359b9abf8f1b44.webp)
 
 #### 解开拦截
 
@@ -210,13 +210,13 @@ bpu
 
 > 语法：`bpu` + 空格
 
-![输入bpu命令解除拦截](https://cdn.bili33.top/gh/miku8miku/images@main/202601122231485.png)
+![输入bpu命令解除拦截](/img/posts/81b6c883a3ddf023.webp)
 
 ##### 验证
 
 **2.** 退出登录页面，再重新进入用户管理页面，发现已不再被拦截
 
-![验证解除拦截效果](https://cdn.bili33.top/gh/miku8miku/images@main/202601122235642.png)
+![验证解除拦截效果](/img/posts/fbabd7ad94243048.webp)
 
  
 
@@ -234,25 +234,25 @@ bpafter http://192.168.xx.xx:8080/cms/manage/loginJump.do
 >
 > `bpafter` + 空格 + 要拦截的接口 URL，然后按回车
 
-![使用bpafter命令拦截响应](https://cdn.bili33.top/gh/miku8miku/images@main/202601122231766.png)
+![使用bpafter命令拦截响应](/img/posts/26d261ff087f9183.webp)
 
 ##### 验证
 
 **2.** 输入账号密码并点击登录，发现无法登录，这是因为响应回传的数据被拦截了
 
-![登录被拦截](https://cdn.bili33.top/gh/miku8miku/images@main/202601122235158.png)
+![登录被拦截](/img/posts/dad01fe63121363f.webp)
 
 ##### 修改或放行
 
 **3.** 打开 Fiddler 可以看到登录的响应数据已被拦截，可以对响应回传的数据进行修改，然后点击运行；如果不对数据进行修改就运行，则本次拦截将被解除
 
-![登录响应被拦截](https://cdn.bili33.top/gh/miku8miku/images@main/202601122235517.png)
+![登录响应被拦截](/img/posts/2f25c23139138eb3.webp)
 
 ##### 页面验证
 
 **4.** 不修改响应回传的数据，直接点击 Run to Completion 运行，则页面将成功登录
 
-![成功登录页面](https://cdn.bili33.top/gh/miku8miku/images@main/202601122231431.png)
+![成功登录页面](/img/posts/6d0d7faabccd9f64.webp)
 
  
 
@@ -264,10 +264,10 @@ bpafter http://192.168.xx.xx:8080/cms/manage/loginJump.do
 bpafter
 ```
 
-![输入bpafter命令解除拦截](https://cdn.bili33.top/gh/miku8miku/images@main/202601122231185.png) 
+![输入bpafter命令解除拦截](/img/posts/56e853c4567e5bf5.webp)
 
 **2.** 退出系统并重新登录，发现已不再被拦截
 
-![验证解除响应拦截效果](https://cdn.bili33.top/gh/miku8miku/images@main/202601122235415.png)
+![验证解除响应拦截效果](/img/posts/225d7a3b22b1bc91.webp)
 
  

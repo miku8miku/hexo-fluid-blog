@@ -1,7 +1,7 @@
 ---
 title: GitHub 多账号登录方法总结
 date: 2026-01-22 07:00:00
-index_img: https://cdn.bili33.top/gh/miku8miku/images@main/202601241527397.png
+index_img: /img/posts/03e0b4d21214db66.webp
 categories: [技术分享]
 tags: [GitHub, 多账号, Git]
 ---
@@ -97,10 +97,10 @@ git push -u origin main
 
 
 
-![image-20260115161445506](https://cdn.bili33.top/gh/miku8miku/images@main/202601151614758.png)
+![image-20260115161445506](/img/posts/208ce39cc6fbad09.webp)
 
-![image-20260115161459553](https://cdn.bili33.top/gh/miku8miku/images@main/202601151614591.png)
+![image-20260115161459553](/img/posts/05d97e96de61cc6d.webp)
 
-![image-20260115162259805](https://cdn.bili33.top/gh/miku8miku/images@main/202601151622864.png)
+![image-20260115162259805](/img/posts/64e41b5b0832eb21.webp)
 
-![image-20260118130505123](https://cdn.bili33.top/gh/miku8miku/images@main/202601181305402.png)
+![image-20260118130505123](/img/posts/71b54ec73d213061.webp)

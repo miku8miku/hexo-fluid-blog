@@ -2,7 +2,7 @@
 
 
 
-![image-20260119201342884](https://cdn.bili33.top/gh/miku8miku/images@main/202601192013620.png)
+![image-20260119201342884](source/img/posts/7e73229909e73768.webp)
 
 #阿里云ESA Pages #阿里云云工开物
 
@@ -19,4 +19,4 @@
 
 “本项目由阿里云ESA提供加速、计算和保护”
 
-![aliyunesapages](https://cdn.bili33.top/gh/miku8miku/images@main/202601192012225.png)
+![aliyunesapages](source/img/posts/fe94761ff361a586.webp)

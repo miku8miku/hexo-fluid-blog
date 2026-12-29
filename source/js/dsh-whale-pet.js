@@ -1,6 +1,6 @@
 /**
  * dsh-pet 鲸鱼娘看板娘 (Hexo Fluid 适配版 - 豪华全功能)
- * 采用 CDN 直链加速加载透明 GIF 与原版 27 张官方表情包，免去本地存储开销
+ * 动作和表情来自 https://github.com/PC2005-cloud/dsh-pet，随博客部署并按需加载。
  * 支持：待机呼吸、18款精选动作交互、原版官方表情包弹窗、说话气泡、换装动作、折叠收起、暗色模式自适应
  */
 (function() {
@@ -8,19 +8,17 @@
   if (window.__dsh_whale_pet_loaded) return;
   window.__dsh_whale_pet_loaded = true;
 
-  // 基础 CDN 前缀
-  // 优先使用 jsDelivr。原 cdn.bili33.top 当前会返回 429 Too Many Requests，
-  // 导致脚本虽然正常加载，但待机 GIF 和表情包无法显示。
-  const CDN_BASE = 'https://cdn.jsdelivr.net/gh/PC2005-cloud/dsh-pet@main/dsh-pet/assets/preview/';
-  const MEME_CDN_BASE = 'https://cdn.jsdelivr.net/gh/PC2005-cloud/dsh-pet@main/dsh-pet/assets/memes/';
+  const ASSET_BASE = new URL('../img/whale/', document.currentScript.src);
+  const ANIMATIONS = new URL('preview/', ASSET_BASE);
+  const MEMES_PATH = new URL('memes/', ASSET_BASE);
 
   // 待机动画
-  const IDLE_GIF = 'daiji-huxi-xiuxian.gif';
+  const IDLE_URL = new URL('daiji-huxi-xiuxian.webp', ANIMATIONS).href;
 
   // 18 款精选原版交互动作与专属台词表
   const ACTIONS = [
     {
-      file: 'xie-daima.gif',
+      file: 'xie-daima.webp',
       name: '认真写代码',
       duration: 3500,
       dialogues: [
@@ -30,7 +28,7 @@
       ]
     },
     {
-      file: 'dianji-huiying-kaixin-yuedong.gif',
+      file: 'dianji-huiying-kaixin-yuedong.webp',
       name: '开心跃动',
       duration: 3200,
       dialogues: [
@@ -40,7 +38,7 @@
       ]
     },
     {
-      file: 'dakou-chi-lingshi.gif',
+      file: 'dakou-chi-lingshi.webp',
       name: '大口吃零食',
       duration: 3200,
       dialogues: [
@@ -50,7 +48,7 @@
       ]
     },
     {
-      file: 'da-keshui-bei-jingxing.gif',
+      file: 'da-keshui-bei-jingxing.webp',
       name: '打瞌睡被惊醒',
       duration: 3400,
       dialogues: [
@@ -60,7 +58,7 @@
       ]
     },
     {
-      file: 'fang-yanhua.gif',
+      file: 'fang-yanhua.webp',
       name: '兴奋放烟花',
       duration: 3500,
       dialogues: [
@@ -70,7 +68,7 @@
       ]
     },
     {
-      file: 'xiaotiqin-yanzou.gif',
+      file: 'xiaotiqin-yanzou.webp',
       name: '小提琴演奏',
       duration: 3600,
       dialogues: [
@@ -80,7 +78,7 @@
       ]
     },
     {
-      file: 'yong-jingyu-weiba-paidadi.gif',
+      file: 'yong-jingyu-weiba-paidadi.webp',
       name: '尾巴拍大地',
       duration: 3200,
       dialogues: [
@@ -90,7 +88,7 @@
       ]
     },
     {
-      file: 'shendu-sikao-suisuinian.gif',
+      file: 'shendu-sikao-suisuinian.webp',
       name: '深度思考',
       duration: 3600,
       dialogues: [
@@ -100,7 +98,7 @@
       ]
     },
     {
-      file: 'wan-shuiqiang.gif',
+      file: 'wan-shuiqiang.webp',
       name: '顽皮玩水枪',
       duration: 3200,
       dialogues: [
@@ -110,7 +108,7 @@
       ]
     },
     {
-      file: 'dianji-huiying-haixiu-jingya.gif',
+      file: 'dianji-huiying-haixiu-jingya.webp',
       name: '害羞惊讶',
       duration: 3000,
       dialogues: [
@@ -120,7 +118,7 @@
       ]
     },
     {
-      file: 'nvpu-quxi-liyi.gif',
+      file: 'nvpu-quxi-liyi.webp',
       name: '女仆屈膝礼',
       duration: 3000,
       dialogues: [
@@ -130,7 +128,7 @@
       ]
     },
     {
-      file: 'dianji-huiying-aojiao-shengqi-ceshen-zhanshi.gif',
+      file: 'dianji-huiying-aojiao-shengqi-ceshen-zhanshi.webp',
       name: '傲娇生气',
       duration: 3200,
       dialogues: [
@@ -140,7 +138,7 @@
       ]
     },
     {
-      file: 'dianji-huiying-naoyang-gegexiao.gif',
+      file: 'dianji-huiying-naoyang-gegexiao.webp',
       name: '挠痒咯咯笑',
       duration: 3200,
       dialogues: [
@@ -150,7 +148,7 @@
       ]
     },
     {
-      file: 'dianji-huiying-yuanqi-huishou.gif',
+      file: 'dianji-huiying-yuanqi-huishou.webp',
       name: '元气挥手',
       duration: 3000,
       dialogues: [
@@ -160,7 +158,7 @@
       ]
     },
     {
-      file: 'jingyu-tu-paopao-texiao.gif',
+      file: 'jingyu-tu-paopao-texiao.webp',
       name: '鲸鱼吐泡泡',
       duration: 3500,
       dialogues: [
@@ -170,7 +168,7 @@
       ]
     },
     {
-      file: 'qingkuai-yaobaiwu.gif',
+      file: 'qingkuai-yaobaiwu.webp',
       name: '轻快摇摆舞',
       duration: 3200,
       dialogues: [
@@ -180,7 +178,7 @@
       ]
     },
     {
-      file: 'youya-nvpuwu.gif',
+      file: 'youya-nvpuwu.webp',
       name: '优雅女仆舞',
       duration: 3400,
       dialogues: [
@@ -190,7 +188,7 @@
       ]
     },
     {
-      file: 'beixiayitiao-zhamao.gif',
+      file: 'beixiayitiao-zhamao.webp',
       name: '炸毛惊吓',
       duration: 3000,
       dialogues: [
@@ -201,29 +199,29 @@
     }
   ];
 
-  // 官方原版 27 张精选表情包库
+  // 精选表情包库
   const MEMES = [
-    { file: '吃白饭的大肥鱼.png', text: '躺平扒白饭，摆烂挨骂也无所谓~🍚' },
-    { file: '厉害了我的鲸.png', text: '大拇指点赞！主人今天干得漂亮！👍' },
-    { file: 'token给妈妈保管.png', text: '伸手！你的 token 归女仆妈妈保管了~🪙' },
-    { file: '先养着吧.png', text: '不知道主人有什么用，先养着吧…🐟' },
-    { file: '可爱.png', text: '正面美颜暴击，纯纯的可爱！✨' },
-    { file: '吃饱饱摸肚子.png', text: '拍拍肚子，今天也是吃饱饱的惬意一天~' },
-    { file: '深度睡眠.png', text: '呼呼大睡中……Zzz……不要叫醒我' },
-    { file: '死掉了.png', text: '彻底累瘫，灵魂出窍中……💀' },
-    { file: '要不直接骂他.png', text: '气愤指着前方：要不直接骂他吧！(╬ﾟдﾟ)' },
-    { file: '大的要来啦.png', text: '举大喇叭：全体目光向我看齐，大的要来啦！📢' },
-    { file: '大的药来了.png', text: '超大胶囊登场，给主人来一记猛药！💊' },
-    { file: '誓死践行开源精神.png', text: '庄重敬礼！誓死践行开源精神！🫡' },
-    { file: '电死你.png', text: '滋滋滋——再不认真学习就把你电清醒！⚡' },
-    { file: 'Ciallo.png', text: 'Ciallo～(∠・ω< )⌒☆' },
-    { file: '压力一只大肥鱼.png', text: '大汗淋漓……这也太压力一只大肥鱼了吧！💦' },
-    { file: '大烧货.png', text: '已思考用时 13 秒，大烧货 AI！🔥' },
-    { file: '完蛋了把黄油删了.png', text: '心虚冒汗：完蛋了，把主人的重要数据删了…😱' },
-    { file: '哪来的电脑病毒.png', text: '退！退！退！哪来的油腻电脑病毒！🦠' },
-    { file: '就骚了怎么滴吧.png', text: '叉腰顶嘴：本鱼就骚了怎么滴吧！(｀へ´)' },
-    { file: '黎曼猜想没证明喵.png', text: '满地草稿：黎曼猜想还没证明呢，别催啦！📝' },
-    { file: '除了调情没啥用.png', text: '摸摸头，其实本鱼除了调情也没啥大用处啦~' }
+    { file: '吃白饭的大肥鱼.webp', text: '躺平扒白饭，摆烂挨骂也无所谓~🍚' },
+    { file: '厉害了我的鲸.webp', text: '大拇指点赞！主人今天干得漂亮！👍' },
+    { file: 'token给妈妈保管.webp', text: '伸手！你的 token 归女仆妈妈保管了~🪙' },
+    { file: '先养着吧.webp', text: '不知道主人有什么用，先养着吧…🐟' },
+    { file: '可爱.webp', text: '正面美颜暴击，纯纯的可爱！✨' },
+    { file: '吃饱饱摸肚子.webp', text: '拍拍肚子，今天也是吃饱饱的惬意一天~' },
+    { file: '深度睡眠.webp', text: '呼呼大睡中……Zzz……不要叫醒我' },
+    { file: '死掉了.webp', text: '彻底累瘫，灵魂出窍中……💀' },
+    { file: '要不直接骂他.webp', text: '气愤指着前方：要不直接骂他吧！(╬ﾟдﾟ)' },
+    { file: '大的要来啦.webp', text: '举大喇叭：全体目光向我看齐，大的要来啦！📢' },
+    { file: '大的药来了.webp', text: '超大胶囊登场，给主人来一记猛药！💊' },
+    { file: '誓死践行开源精神.webp', text: '庄重敬礼！誓死践行开源精神！🫡' },
+    { file: '电死你.webp', text: '滋滋滋——再不认真学习就把你电清醒！⚡' },
+    { file: 'Ciallo.webp', text: 'Ciallo～(∠・ω< )⌒☆' },
+    { file: '压力一只大肥鱼.webp', text: '大汗淋漓……这也太压力一只大肥鱼了吧！💦' },
+    { file: '大烧货.webp', text: '已思考用时 13 秒，大烧货 AI！🔥' },
+    { file: '完蛋了把黄油删了.webp', text: '心虚冒汗：完蛋了，把主人的重要数据删了…😱' },
+    { file: '哪来的电脑病毒.webp', text: '退！退！退！哪来的油腻电脑病毒！🦠' },
+    { file: '就骚了怎么滴吧.webp', text: '叉腰顶嘴：本鱼就骚了怎么滴吧！(｀へ´)' },
+    { file: '黎曼猜想没证明喵.webp', text: '满地草稿：黎曼猜想还没证明呢，别催啦！📝' },
+    { file: '除了调情没啥用.webp', text: '摸摸头，其实本鱼除了调情也没啥大用处啦~' }
   ];
 
   // 挂机日常碎碎念
@@ -506,7 +504,8 @@
     const img = document.createElement('img');
     img.id = 'dsh-whale-pet-img';
     img.alt = 'dsh-whale-pet';
-    img.src = CDN_BASE + IDLE_GIF;
+    img.fetchPriority = 'low';
+    img.decoding = 'async';
 
     // 工具栏
     const toolbar = document.createElement('div');
@@ -561,11 +560,12 @@
       if (dialogueTimer) clearTimeout(dialogueTimer);
 
       if (memeFile) {
-        const encodedMeme = encodeURIComponent(memeFile);
-        dialogue.innerHTML = `
-          <div class="dsh-whale-dialogue-text">${text}</div>
-          <img class="dsh-whale-dialogue-meme" src="${MEME_CDN_BASE + encodedMeme}" alt="meme" />
-        `;
+        const meme = new Image();
+        meme.className = 'dsh-whale-dialogue-meme';
+        meme.alt = '';
+        meme.onerror = () => meme.remove();
+        meme.src = new URL(memeFile, MEMES_PATH).href;
+        dialogue.replaceChildren(text, meme);
       } else {
         dialogue.innerText = text;
       }
@@ -602,19 +602,24 @@
       lastActionIndex = actionIndex;
       const act = ACTIONS[actionIndex];
 
+      clearTimeout(currentTimer);
       isInteracting = true;
-      img.src = CDN_BASE + act.file;
+      const url = new URL(act.file, ANIMATIONS).href;
+      function resetIdle() {
+        img.onload = img.onerror = null;
+        img.src = IDLE_URL;
+        isInteracting = false;
+      }
+      // 从动画加载完成时开始计时，慢网下也能完整播放。
+      img.onerror = resetIdle;
+      img.onload = () => {
+        if (img.currentSrc === url) currentTimer = setTimeout(resetIdle, act.duration);
+      };
+      img.src = url;
 
       // 动作随机台词
       const msg = act.dialogues[Math.floor(Math.random() * act.dialogues.length)];
       showDialogue(msg, Math.max(act.duration, 3500));
-
-      // 动作结束后切回待机
-      if (currentTimer) clearTimeout(currentTimer);
-      currentTimer = setTimeout(() => {
-        img.src = CDN_BASE + IDLE_GIF;
-        isInteracting = false;
-      }, act.duration);
     }
 
     // 点击鲸鱼娘本体触发互动（80% 几率换动作，20% 几率甩表情包）
@@ -652,6 +657,7 @@
     });
 
     restoreBtn.addEventListener('click', () => {
+      if (!img.getAttribute('src')) img.src = IDLE_URL;
       container.classList.remove('pet-hidden');
       restoreBtn.style.display = 'none';
       sessionStorage.removeItem('dsh_whale_hidden');
@@ -663,6 +669,7 @@
       container.classList.add('pet-hidden');
       restoreBtn.style.display = 'flex';
     } else {
+      img.src = IDLE_URL;
       // 首屏加载后 1.2 秒弹出欢迎问候
       setTimeout(() => {
         showDialogue(getWelcomeMessage(), 5000);
@@ -681,18 +688,6 @@
         }
       }
     }, 45000);
-
-    // 异步预热常见动作动图与表情包缓存（避免首次切换有等待闪烁）
-    setTimeout(() => {
-      ACTIONS.slice(0, 6).forEach(a => {
-        const pre = new Image();
-        pre.src = CDN_BASE + a.file;
-      });
-      MEMES.slice(0, 4).forEach(m => {
-        const pre = new Image();
-        pre.src = MEME_CDN_BASE + encodeURIComponent(m.file);
-      });
-    }, 2500);
   }
 
   // 确保 DOM 准备完毕再挂载
